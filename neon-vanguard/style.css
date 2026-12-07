@@ -1,0 +1,47 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: #07080f;
+  color: #c9d3ee;
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: min(100vw - 16px, (100vh - 60px) * 960 / 544);
+}
+
+#game {
+  width: 100%;
+  aspect-ratio: 960 / 544;
+  background: #000;
+  border: 2px solid #1e2a4a;
+  border-radius: 6px;
+  box-shadow: 0 0 40px rgba(61, 225, 255, 0.15);
+  image-rendering: pixelated;
+}
+
+#help {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  font-size: 13px;
+  color: #7f8bb0;
+}
+
+#help b {
+  color: #3de1ff;
+  font-weight: 700;
+}
